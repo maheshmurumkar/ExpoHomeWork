@@ -1,8 +1,8 @@
 package com;
 
 public class Anagramstring {
-static String s="silent";
-static String t="listen";
+static String s="silentk";
+static String t="listeno";
 
 	public static void main(String[] args) {
 		char[] as =s.toCharArray();
@@ -13,7 +13,7 @@ static String t="listen";
 			for(int i=0;i<as.length;i++) {
 				
 				for(int j=0;j<at.length;j++) {
-					if(as[i]==at[j]) {
+					if(as[i]==at[j]&&as[i]!=at[j]) {
 						flag = true;
 					}
 					

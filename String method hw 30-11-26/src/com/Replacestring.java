@@ -16,7 +16,7 @@ public class Replacestring {
 		
 		System.out.println("name of s is: "+s);
 		System.out.println("name of t is: "+t);
-
+		
 	}
 
 }
