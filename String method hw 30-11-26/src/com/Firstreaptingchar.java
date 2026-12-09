@@ -10,7 +10,7 @@ public class Firstreaptingchar {
 		
 				for(int i = 0; i<arraychar.length; i++) {
 				if(isvisited[i]==false) {	
-					int count =1;
+					int count =0;
 					
 				for (int j =i+1; j< isvisited.length; j++) {
 						
@@ -20,7 +20,7 @@ public class Firstreaptingchar {
 				}
 			}
 				if(count>0) {
-				System.out.println("The CHAR: "+arraychar[i]+" is repeated: "+count+" times");
+				System.out.println("The CHAR: "+arraychar[i]+" is repeated: "+(count+1)+" times");
 				break;
 			}
 		}
