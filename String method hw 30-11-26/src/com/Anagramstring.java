@@ -1,30 +1,32 @@
 package com;
 
 public class Anagramstring {
-static String s="silentk";
-static String t="listeno";
+static String s="silent";
+static String t="listen";
 
 	public static void main(String[] args) {
 		char[] as =s.toCharArray();
 		char[] at =t.toCharArray();
-		boolean flag=false;
-		if (as.length==at.length ) {
-			
+	
+		
+		if (as.length!=at.length ) {
+			return;}
+		
 			for(int i=0;i<as.length;i++) {
+				boolean fff=false;
 				
 				for(int j=0;j<at.length;j++) {
-					if(as[i]==at[j]&&as[i]!=at[j]) {
-						flag = true;
+					if(as[i]==at[j]) {
+						at[j] = '0';
+						fff=true;
 					}
-					
 				}
-			}
-		}
-		if(flag) {
+				if(!fff){
+					System.out.println("given string is not anagram");
+					return;
+				}	
+				}
 			System.out.println("given string is anagram");
-		}else {
-			System.out.println("given string is not anagram");
-		}
-	}
-
+		} 
 }
+

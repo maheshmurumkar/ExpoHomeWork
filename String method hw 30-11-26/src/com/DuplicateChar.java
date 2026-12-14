@@ -19,8 +19,8 @@ public class DuplicateChar {
 					count++;
 				}
 			}
-				if(count>0) {
-				System.out.println("The CHAR: "+arraychar[i]+" is repeated: "+count+" times");
+				if(count>1) {
+				System.out.println("The CHAR: "+arraychar[i]+" is repeated: "+(count)+" times");
 				
 			}
 		}
